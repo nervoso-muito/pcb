@@ -1,0 +1,6 @@
+$NetBSD: distinfo,v 1.26 2017/10/24 02:21:55 dmcmahill Exp $
+
+BLAKE2s (geda-pcb/pcb-4.3.0.tar.gz) = f286653bdc2a35babf3399b9068c6c1c0aa27518b514c7aab591917da6891f35
+SHA512 (geda-pcb/pcb-4.3.0.tar.gz) = eaee631c7c2d0a8047e95634ac1a3892fa38d621d7fd3c8aafaaa05692cf6e6a92ea5733bf512631f9f8c2ff5b6dbeeda7f304cd35cfb771d339976842d64039
+Size (geda-pcb/pcb-4.3.0.tar.gz) = 5383782 bytes
+SHA1 (patch-data_pcb.desktop.in) = cc422325ac715d507bafa6393f068db392b81ccc

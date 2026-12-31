@@ -1,0 +1,10 @@
+$NetBSD$
+
+--- data/pcb.desktop.in.orig	2021-11-13 03:04:24.685088194 +0000
++++ data/pcb.desktop.in
+@@ -7,4 +7,4 @@ Type=Application
+ Exec=pcb %f
+ Icon=pcb
+ MimeType=application/x-pcb-layout;application/x-pcb-footprint;
+-Categories=Engineering;Electronics;Development;
++Categories=Engineering;Electronics
